@@ -1,5 +1,5 @@
 # Image Docker de proxmox-backup-client (Debian trixie + dépôt Proxmox pbs-no-subscription).
-# Le dépôt Proxmox ne publie le client que pour amd64 : l'image est amd64 uniquement.
+# Image amd64 uniquement (en arm64, Proxmox ne publie le client que dans le composant test de pbs-client).
 IMAGE    ?= mathmath350/pbs-client
 PLATFORM ?= linux/amd64
 

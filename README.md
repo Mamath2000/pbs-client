@@ -3,8 +3,8 @@
 Image Docker de `proxmox-backup-client`, pour sauvegarder vers un Proxmox Backup Server depuis un hôte
 où le client n'est pas installable (Unraid, distribution non Debian) : [`mathmath350/pbs-client`](https://hub.docker.com/r/mathmath350/pbs-client).
 
-- Debian trixie + dépôt Proxmox `pbs-no-subscription` ; **amd64 uniquement** (le dépôt Proxmox ne publie
-  pas le client pour d'autres architectures).
+- Debian trixie + dépôt Proxmox `pbs-no-subscription` ; **amd64 uniquement** (en arm64, Proxmox ne publie
+  le client que dans le composant `test` de son dépôt `pbs-client`).
 - Point d'entrée : `proxmox-backup-client`. Tags : `latest` et la version du client (ex. `4.0.18`).
 
 ```bash
